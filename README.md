@@ -6,6 +6,8 @@ AI-assisted marine microscopy prototype: identifies plankton from 8 known
 classes, retrieves the closest reference specimens, and flags specimens that
 look unfamiliar for human review instead of forcing a label.
 
+**Live demo:** https://graenvao-planktontriage.streamlit.app/
+
 **Honest headline (curated benchmark only):** 0.987 macro-F1 across 8
 selected, capped SMHI IFCB134 classes on held-out acquisition samples; the
 frozen review rule flagged 130/145 images from 2 withheld test classes while
