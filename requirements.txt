@@ -1,0 +1,9 @@
+# Ranges for Streamlit Community Cloud compatibility; exact versions that
+# produced the frozen results are recorded in results/*.json.
+numpy>=1.26
+pandas>=2.0
+Pillow>=10.0
+torch>=2.0
+torchvision>=0.15
+streamlit>=1.45
+requests>=2.31

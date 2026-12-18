@@ -1,0 +1,10 @@
+{
+  "images_audited": 3779,
+  "unique_file_sha256": 3779,
+  "unique_pixel_sha256": 3779,
+  "cross_split_file_duplicates": {},
+  "cross_split_pixel_duplicates": {},
+  "within_split_file_duplicates": {},
+  "within_split_pixel_duplicates": {},
+  "filename_object_id_correspondence": "asserted for all manifest paths"
+}

@@ -1,0 +1,485 @@
+{
+  "dataset": "SMHI IFCB Plankton Image Reference Library v7",
+  "doi": "10.17044/SCILIFELAB.25883455",
+  "split_unit": "whole water sample (IFCB134 only)",
+  "known_classes": [
+    "Mesodinium_rubrum",
+    "Nodularia_spumigena_filament",
+    "Dactyliosolen_fragilissimus",
+    "Octactis_speculum",
+    "Aphanizomenon_flosaquae_filament",
+    "Snowella_Woronichinia",
+    "Skeletonema_spp",
+    "Heterocapsa_rotundata"
+  ],
+  "unfamiliar_val_classes": [
+    "Oocystis_spp",
+    "Cerataulina_pelagica"
+  ],
+  "unfamiliar_test_classes": [
+    "Pseudosolenia_calcar-avis",
+    "Chaetoceros_danicus"
+  ],
+  "split_counts": {
+    "train": 2160,
+    "val_known": 695,
+    "test_known": 678,
+    "val_unfamiliar": 101,
+    "test_unfamiliar": 145
+  },
+  "split_sample_counts": {
+    "train": 380,
+    "val_known": 124,
+    "test_known": 127,
+    "val_unfamiliar": 34,
+    "test_unfamiliar": 35
+  },
+  "validation": {
+    "auroc_by_scorer": {
+      "neg_max_softmax": 0.7914025215471188,
+      "nn_distance": 0.7806538927274023,
+      "mean_knn_distance": 0.7788588930835529
+    },
+    "chosen_scorer": "neg_max_softmax",
+    "threshold": -0.9929351210594177,
+    "known_macro_f1": 0.9930626730688791
+  },
+  "test": {
+    "known_macro_f1": 0.9874990210180289,
+    "known_balanced_accuracy": 0.9875,
+    "known_accuracy": 0.9867256637168141,
+    "per_class_recall": {
+      "Mesodinium_rubrum": 0.9888888888888889,
+      "Nodularia_spumigena_filament": 0.9777777777777777,
+      "Dactyliosolen_fragilissimus": 0.9666666666666667,
+      "Octactis_speculum": 1.0,
+      "Aphanizomenon_flosaquae_filament": 0.9777777777777777,
+      "Snowella_Woronichinia": 1.0,
+      "Skeletonema_spp": 0.9888888888888889,
+      "Heterocapsa_rotundata": 1.0
+    },
+    "per_class_test_images": {
+      "Mesodinium_rubrum": 90,
+      "Nodularia_spumigena_filament": 90,
+      "Dactyliosolen_fragilissimus": 90,
+      "Octactis_speculum": 58,
+      "Aphanizomenon_flosaquae_filament": 90,
+      "Snowella_Woronichinia": 90,
+      "Skeletonema_spp": 90,
+      "Heterocapsa_rotundata": 80
+    },
+    "retrieval_recall_at_3": 0.9911504424778761,
+    "unknown_auroc": 0.9393144135896654,
+    "unknown_auprc": 0.737599890843587,
+    "false_accept_rate_unfamiliar": 0.10344827586206896,
+    "false_reject_rate_known": 0.12979351032448377,
+    "risk_coverage": [
+      {
+        "policy": "review_rate_0.0",
+        "reviewed": 0,
+        "review_rate": 0.0,
+        "coverage": 1.0,
+        "accepted": 823,
+        "accepted_overall_accuracy": 0.8128797083839611,
+        "accepted_known_accuracy": 0.9867256637168141,
+        "unfamiliar_accepted": 145,
+        "unfamiliar_total": 145,
+        "unfamiliar_caught_in_review": 0,
+        "known_reviewed": 0,
+        "review_yield_unfamiliar_fraction": null,
+        "unfamiliar_catch_rate": 0.0
+      },
+      {
+        "policy": "review_rate_0.1",
+        "reviewed": 82,
+        "review_rate": 0.09963547995139732,
+        "coverage": 0.9003645200486027,
+        "accepted": 741,
+        "accepted_overall_accuracy": 0.8893387314439946,
+        "accepted_known_accuracy": 0.9984848484848485,
+        "unfamiliar_accepted": 81,
+        "unfamiliar_total": 145,
+        "unfamiliar_caught_in_review": 64,
+        "known_reviewed": 18,
+        "review_yield_unfamiliar_fraction": 0.7804878048780488,
+        "unfamiliar_catch_rate": 0.4413793103448276
+      },
+      {
+        "policy": "review_rate_0.2",
+        "reviewed": 165,
+        "review_rate": 0.20048602673147023,
+        "coverage": 0.7995139732685298,
+        "accepted": 658,
+        "accepted_overall_accuracy": 0.958966565349544,
+        "accepted_known_accuracy": 0.9984177215189873,
+        "unfamiliar_accepted": 26,
+        "unfamiliar_total": 145,
+        "unfamiliar_caught_in_review": 119,
+        "known_reviewed": 46,
+        "review_yield_unfamiliar_fraction": 0.7212121212121212,
+        "unfamiliar_catch_rate": 0.8206896551724138
+      },
+      {
+        "policy": "review_rate_0.3",
+        "reviewed": 247,
+        "review_rate": 0.3001215066828676,
+        "coverage": 0.6998784933171325,
+        "accepted": 576,
+        "accepted_overall_accuracy": 0.9809027777777778,
+        "accepted_known_accuracy": 0.9982332155477032,
+        "unfamiliar_accepted": 10,
+        "unfamiliar_total": 145,
+        "unfamiliar_caught_in_review": 135,
+        "known_reviewed": 112,
+        "review_yield_unfamiliar_fraction": 0.5465587044534413,
+        "unfamiliar_catch_rate": 0.9310344827586207
+      },
+      {
+        "policy": "review_rate_0.5",
+        "reviewed": 412,
+        "review_rate": 0.5006075334143378,
+        "coverage": 0.4993924665856622,
+        "accepted": 411,
+        "accepted_overall_accuracy": 0.9854014598540146,
+        "accepted_known_accuracy": 0.9975369458128078,
+        "unfamiliar_accepted": 5,
+        "unfamiliar_total": 145,
+        "unfamiliar_caught_in_review": 140,
+        "known_reviewed": 272,
+        "review_yield_unfamiliar_fraction": 0.33980582524271846,
+        "unfamiliar_catch_rate": 0.9655172413793104
+      },
+      {
+        "policy": "frozen_threshold",
+        "reviewed": 218,
+        "review_rate": 0.2648845686512758,
+        "coverage": 0.7351154313487241,
+        "accepted": 605,
+        "accepted_overall_accuracy": 0.9735537190082645,
+        "accepted_known_accuracy": 0.9983050847457627,
+        "unfamiliar_accepted": 15,
+        "unfamiliar_total": 145,
+        "unfamiliar_caught_in_review": 130,
+        "known_reviewed": 88,
+        "review_yield_unfamiliar_fraction": 0.5963302752293578,
+        "unfamiliar_catch_rate": 0.896551724137931
+      }
+    ],
+    "unknown_auprc_definition": "tie-grouped average precision"
+  },
+  "sample_clustered_bootstrap": {
+    "reps": 1000,
+    "unit": "water sample (joint known+unfamiliar union)",
+    "seed": 20261219,
+    "n_union_samples": 131,
+    "known_macro_f1": {
+      "ci95": [
+        0.9774250338169485,
+        0.9945868614104248
+      ],
+      "bootstrap_median": 0.987460715204199
+    },
+    "unknown_auroc": {
+      "ci95": [
+        0.9143834825382984,
+        0.9637897191978405
+      ],
+      "bootstrap_median": 0.9397095850862214
+    },
+    "false_accept_rate_unfamiliar": {
+      "ci95": [
+        0.0478970630168235,
+        0.16025641025641027
+      ],
+      "bootstrap_median": 0.10091951179284182
+    }
+  },
+  "failures": {
+    "confident_wrong_known": [
+      {
+        "path": "Nodularia_spumigena_filament/D20220716T104455_IFCB134_00040.png",
+        "sample": "D20220716T104455_IFCB134",
+        "true": "Nodularia_spumigena_filament",
+        "predicted": "Mesodinium_rubrum",
+        "score": 0.9997658133506775
+      },
+      {
+        "path": "Dactyliosolen_fragilissimus/D20221019T090429_IFCB134_01233.png",
+        "sample": "D20221019T090429_IFCB134",
+        "true": "Dactyliosolen_fragilissimus",
+        "predicted": "Skeletonema_spp",
+        "score": 0.8076086044311523
+      },
+      {
+        "path": "Nodularia_spumigena_filament/D20260812T060812_IFCB134_00986.png",
+        "sample": "D20260812T060812_IFCB134",
+        "true": "Nodularia_spumigena_filament",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "score": 0.7588050365447998
+      },
+      {
+        "path": "Aphanizomenon_flosaquae_filament/D20220716T062403_IFCB134_00152.png",
+        "sample": "D20220716T062403_IFCB134",
+        "true": "Aphanizomenon_flosaquae_filament",
+        "predicted": "Skeletonema_spp",
+        "score": 0.734212338924408
+      },
+      {
+        "path": "Dactyliosolen_fragilissimus/D20241023T034932_IFCB134_00066.png",
+        "sample": "D20241023T034932_IFCB134",
+        "true": "Dactyliosolen_fragilissimus",
+        "predicted": "Snowella_Woronichinia",
+        "score": 0.7142054438591003
+      },
+      {
+        "path": "Skeletonema_spp/D20230312T182912_IFCB134_01244.png",
+        "sample": "D20230312T182912_IFCB134",
+        "true": "Skeletonema_spp",
+        "predicted": "Dactyliosolen_fragilissimus",
+        "score": 0.6420727968215942
+      },
+      {
+        "path": "Aphanizomenon_flosaquae_filament/D20220716T195237_IFCB134_00242.png",
+        "sample": "D20220716T195237_IFCB134",
+        "true": "Aphanizomenon_flosaquae_filament",
+        "predicted": "Dactyliosolen_fragilissimus",
+        "score": 0.5193749666213989
+      },
+      {
+        "path": "Mesodinium_rubrum/D20230314T010507_IFCB134_00837.png",
+        "sample": "D20230314T010507_IFCB134",
+        "true": "Mesodinium_rubrum",
+        "predicted": "Snowella_Woronichinia",
+        "score": 0.4271772503852844
+      },
+      {
+        "path": "Dactyliosolen_fragilissimus/D20250925T161921_IFCB134_01050.png",
+        "sample": "D20250925T161921_IFCB134",
+        "true": "Dactyliosolen_fragilissimus",
+        "predicted": "Snowella_Woronichinia",
+        "score": 0.3905525505542755
+      }
+    ],
+    "accepted_unfamiliar_count": 15,
+    "accepted_unfamiliar_examples": [
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241023T013327_IFCB134_00196.png",
+        "sample": "D20241023T013327_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Dactyliosolen_fragilissimus",
+        "unfamiliarity": -0.9989551305770874
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241109T022137_IFCB134_00216.png",
+        "sample": "D20241109T022137_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Dactyliosolen_fragilissimus",
+        "unfamiliarity": -0.9994575381278992
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241023T013327_IFCB134_00281.png",
+        "sample": "D20241023T013327_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.9948276877403259
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20250925T122401_IFCB134_01286.png",
+        "sample": "D20250925T122401_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.9995008707046509
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20230915T113552_IFCB134_01625.png",
+        "sample": "D20230915T113552_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.9938344955444336
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20250925T122401_IFCB134_00926.png",
+        "sample": "D20250925T122401_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.9934192299842834
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241023T013327_IFCB134_00174.png",
+        "sample": "D20241023T013327_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Dactyliosolen_fragilissimus",
+        "unfamiliarity": -0.9978978633880615
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20250925T122401_IFCB134_00602.png",
+        "sample": "D20250925T122401_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.999950647354126
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241024T052146_IFCB134_00015.png",
+        "sample": "D20241024T052146_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.9986276626586914
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241024T052146_IFCB134_00257.png",
+        "sample": "D20241024T052146_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Dactyliosolen_fragilissimus",
+        "unfamiliarity": -0.9999337196350098
+      }
+    ],
+    "flagged_unfamiliar_examples": [
+      {
+        "path": "Pseudosolenia_calcar-avis/D20231111T012224_IFCB134_02040.png",
+        "sample": "D20231111T012224_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.5461409687995911
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241024T052146_IFCB134_00211.png",
+        "sample": "D20241024T052146_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.851274311542511
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20230915T132730_IFCB134_02946.png",
+        "sample": "D20230915T132730_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.8340152502059937
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20250925T161921_IFCB134_01226.png",
+        "sample": "D20250925T161921_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.9832200407981873
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20230915T100436_IFCB134_01422.png",
+        "sample": "D20230915T100436_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.9572621583938599
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20230915T113552_IFCB134_02079.png",
+        "sample": "D20230915T113552_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.9794387817382812
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20230915T093804_IFCB134_01776.png",
+        "sample": "D20230915T093804_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.7177364826202393
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20241023T034932_IFCB134_00197.png",
+        "sample": "D20241023T034932_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.5031400918960571
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20250925T122401_IFCB134_01360.png",
+        "sample": "D20250925T122401_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Skeletonema_spp",
+        "unfamiliarity": -0.9488306641578674
+      },
+      {
+        "path": "Pseudosolenia_calcar-avis/D20231111T012224_IFCB134_00244.png",
+        "sample": "D20231111T012224_IFCB134",
+        "true": "Pseudosolenia_calcar-avis",
+        "predicted": "Aphanizomenon_flosaquae_filament",
+        "unfamiliarity": -0.9284376502037048
+      }
+    ]
+  },
+  "latency_median_s_single_image": 0.08045377500013728,
+  "model": {
+    "backbone": "ResNet18 ImageNet frozen",
+    "head": "multinomial logistic regression",
+    "image_size": 128,
+    "embedding_dim": 512
+  },
+  "artifact": {
+    "run_id": "0074f63cd3c1e23c",
+    "manifest_fingerprint": "4c13f6a62d7043742e875841778b9c4e31cd5aeaa2b0bfcbadd21d933ff1bd47",
+    "model": {
+      "backbone": "ResNet18 ImageNet frozen (torchvision ResNet18_Weights.DEFAULT)",
+      "image_size": 128,
+      "preprocessing": "aspect-preserving white pad, bilinear resize, ImageNet mean/std",
+      "embedding_dim": 512,
+      "head": "multinomial logistic regression, L2=1.0, torch LBFGS"
+    },
+    "benchmark": "smhi_v2",
+    "chosen_scorer": "neg_max_softmax",
+    "threshold": -0.9929351210594177,
+    "known_classes": [
+      "Mesodinium_rubrum",
+      "Nodularia_spumigena_filament",
+      "Dactyliosolen_fragilissimus",
+      "Octactis_speculum",
+      "Aphanizomenon_flosaquae_filament",
+      "Snowella_Woronichinia",
+      "Skeletonema_spp",
+      "Heterocapsa_rotundata"
+    ],
+    "cache_state_before_stamp": "legacy-unfingerprinted (stamped after reproduction check)"
+  },
+  "per_unfamiliar_class": {
+    "validation": {
+      "Cerataulina_pelagica": {
+        "n_images": 49,
+        "n_samples": 17,
+        "auroc_vs_known_pool": 0.7241227426222288,
+        "false_accept_count": 26,
+        "false_accept_rate": 0.5306122448979592,
+        "top_wrong_known_class": "Dactyliosolen_fragilissimus",
+        "top_wrong_known_count": 42
+      },
+      "Oocystis_spp": {
+        "n_images": 52,
+        "n_samples": 17,
+        "auroc_vs_known_pool": 0.8548007747648035,
+        "false_accept_count": 14,
+        "false_accept_rate": 0.2692307692307692,
+        "top_wrong_known_class": "Mesodinium_rubrum",
+        "top_wrong_known_count": 43
+      },
+      "_macro_false_accept_rate": 0.39992150706436425
+    },
+    "test": {
+      "Chaetoceros_danicus": {
+        "n_images": 66,
+        "n_samples": 25,
+        "auroc_vs_known_pool": 0.9734513274336283,
+        "false_accept_count": 2,
+        "false_accept_rate": 0.030303030303030304,
+        "top_wrong_known_class": "Aphanizomenon_flosaquae_filament",
+        "top_wrong_known_count": 26
+      },
+      "Pseudosolenia_calcar-avis": {
+        "n_images": 79,
+        "n_samples": 11,
+        "auroc_vs_known_pool": 0.9107949665807848,
+        "false_accept_count": 13,
+        "false_accept_rate": 0.16455696202531644,
+        "top_wrong_known_class": "Aphanizomenon_flosaquae_filament",
+        "top_wrong_known_count": 35
+      },
+      "_macro_false_accept_rate": 0.09742999616417337
+    }
+  }
+}

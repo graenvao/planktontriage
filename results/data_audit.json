@@ -1,0 +1,261 @@
+{
+  "total_images": 63074,
+  "n_classes": 50,
+  "class_counts": {
+    "Amylax_triacantha": 19,
+    "Aphanizomenon_flosaquae": 6989,
+    "Aphanothece_paralleliformis": 29,
+    "Beads": 125,
+    "Centrales_sp": 480,
+    "Ceratoneis_closterium": 45,
+    "Chaetoceros_sp": 1382,
+    "Chaetoceros_sp_single": 213,
+    "Chlorococcales": 95,
+    "Chroococcales": 142,
+    "Chroococcus_small": 827,
+    "Ciliata": 243,
+    "Cryptomonadales": 713,
+    "Cryptophyceae-Teleaulax": 6830,
+    "Cyclotella_choctawhatcheeana": 102,
+    "Cymbomonas_tetramitiformis": 199,
+    "Dinophyceae": 1433,
+    "Dinophysis_acuminata": 217,
+    "Dolichospermum-Anabaenopsis": 12280,
+    "Dolichospermum-Anabaenopsis-coiled": 2504,
+    "Euglenophyceae": 102,
+    "Eutreptiella_sp": 2247,
+    "Gonyaulax_verior": 22,
+    "Gymnodiniales": 69,
+    "Gymnodinium_like": 158,
+    "Heterocapsa_rotundata": 614,
+    "Heterocapsa_triquetra": 3276,
+    "Heterocyte": 263,
+    "Katablepharis_remigera": 54,
+    "Licmophora_sp": 74,
+    "Melosira_arctica": 43,
+    "Merismopedia_sp": 98,
+    "Mesodinium_rubrum": 1132,
+    "Monoraphidium_contortum": 327,
+    "Nitzschia_paleacea": 65,
+    "Nodularia_spumigena": 169,
+    "Oocystis_sp": 842,
+    "Oscillatoriales": 4440,
+    "Pauliella_taeniata": 119,
+    "Pennales_sp_thick": 210,
+    "Pennales_sp_thin": 781,
+    "Peridiniella_catenata_chain": 193,
+    "Peridiniella_catenata_single": 899,
+    "Prorocentrum_cordatum": 276,
+    "Pseudopedinella_sp": 379,
+    "Pyramimonas_sp": 1224,
+    "Skeletonema_marinoi": 4128,
+    "Snowella-Woronichinia": 2950,
+    "Thalassiosira_levanderi": 2537,
+    "Uroglenopsis_sp": 516
+  },
+  "unique_hashes": 63074,
+  "duplicate_groups": 0,
+  "duplicate_images_extra": 0,
+  "cross_class_duplicate_groups": 0,
+  "cross_class_examples": [],
+  "dimension_top20": [
+    [
+      [
+        96,
+        50
+      ],
+      3277
+    ],
+    [
+      [
+        88,
+        50
+      ],
+      1983
+    ],
+    [
+      [
+        104,
+        50
+      ],
+      1713
+    ],
+    [
+      [
+        104,
+        58
+      ],
+      1700
+    ],
+    [
+      [
+        96,
+        58
+      ],
+      1539
+    ],
+    [
+      [
+        88,
+        42
+      ],
+      1208
+    ],
+    [
+      [
+        96,
+        42
+      ],
+      841
+    ],
+    [
+      [
+        104,
+        66
+      ],
+      838
+    ],
+    [
+      [
+        80,
+        50
+      ],
+      837
+    ],
+    [
+      [
+        112,
+        58
+      ],
+      793
+    ],
+    [
+      [
+        80,
+        42
+      ],
+      722
+    ],
+    [
+      [
+        112,
+        66
+      ],
+      722
+    ],
+    [
+      [
+        88,
+        58
+      ],
+      716
+    ],
+    [
+      [
+        96,
+        66
+      ],
+      649
+    ],
+    [
+      [
+        112,
+        74
+      ],
+      599
+    ],
+    [
+      [
+        120,
+        74
+      ],
+      563
+    ],
+    [
+      [
+        120,
+        66
+      ],
+      449
+    ],
+    [
+      [
+        120,
+        82
+      ],
+      438
+    ],
+    [
+      [
+        104,
+        74
+      ],
+      416
+    ],
+    [
+      [
+        112,
+        50
+      ],
+      389
+    ]
+  ],
+  "n_distinct_dimensions": 2477,
+  "modes": {
+    "L": 63074
+  },
+  "filename_patterns_top10": [
+    [
+      "Dolichospermum_Anabaenopsis_#.png",
+      12280
+    ],
+    [
+      "Aphanizomenon_flosaquae_#.png",
+      6989
+    ],
+    [
+      "Cryptophyceae_drop_#.png",
+      5140
+    ],
+    [
+      "Oscillatoriales_#.png",
+      4440
+    ],
+    [
+      "Skeletonema_marinoi_#.png",
+      4128
+    ],
+    [
+      "Heterocapsa_triquetra_#.png",
+      3276
+    ],
+    [
+      "Snowella_Woronichinia_sp._dense_#.png",
+      2950
+    ],
+    [
+      "Thalassiosira_levanderi_#.png",
+      2537
+    ],
+    [
+      "Dolichospermum_Anabaenopsis_round_curly_#.png",
+      2504
+    ],
+    [
+      "Eutreptiella_sp_#.png",
+      2247
+    ]
+  ],
+  "sample_filenames": [
+    "Amylax_triacantha_1.png",
+    "Amylax_triacantha_10.png",
+    "Amylax_triacantha_11.png",
+    "Amylax_triacantha_12.png",
+    "Amylax_triacantha_13.png",
+    "Amylax_triacantha_14.png",
+    "Amylax_triacantha_15.png",
+    "Amylax_triacantha_16.png",
+    "Amylax_triacantha_17.png",
+    "Amylax_triacantha_18.png"
+  ]
+}

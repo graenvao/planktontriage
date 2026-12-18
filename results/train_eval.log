@@ -1,0 +1,80 @@
+train (2160, 512) 186.0s
+val_known (720, 512) 31.2s
+test_known (720, 512) 83.8s
+val_unfamiliar (500, 512) 56.4s
+test_unfamiliar (467, 512) 43.2s
+validation AUROC by scorer: {'neg_max_softmax': 0.7064694444444445, 'nn_distance': 0.8997611111111111, 'mean_knn_distance': 0.8873861111111111}
+chosen scorer: nn_distance threshold: 0.07232064008712769
+{
+  "auroc_by_scorer": {
+    "neg_max_softmax": 0.7064694444444445,
+    "nn_distance": 0.8997611111111111,
+    "mean_knn_distance": 0.8873861111111111
+  },
+  "chosen_scorer": "nn_distance",
+  "threshold": 0.07232064008712769,
+  "known_macro_f1": 0.9612813202968951
+}
+{
+  "known_macro_f1": 0.9707752471593656,
+  "known_balanced_accuracy": 0.9708333333333333,
+  "known_accuracy": 0.9708333333333333,
+  "per_class_recall": {
+    "Aphanizomenon_flosaquae": 0.9666666666666667,
+    "Chaetoceros_sp": 0.9555555555555556,
+    "Cryptophyceae-Teleaulax": 0.9444444444444444,
+    "Eutreptiella_sp": 0.9333333333333333,
+    "Heterocapsa_triquetra": 0.9777777777777777,
+    "Pyramimonas_sp": 1.0,
+    "Skeletonema_marinoi": 0.9888888888888889,
+    "Snowella-Woronichinia": 1.0
+  },
+  "retrieval_recall_at_3": 0.9805555555555555,
+  "unknown_auroc": 0.8414079229122056,
+  "unknown_auprc": 0.713872300029898,
+  "false_accept_rate_unfamiliar": 0.23126338329764454,
+  "false_reject_rate_known": 0.23055555555555557,
+  "risk_coverage": [
+    {
+      "review_rate": 0.0,
+      "coverage": 1.0,
+      "accepted_known_accuracy": 0.9708333333333333,
+      "unfamiliar_accepted": 467,
+      "unfamiliar_total": 467,
+      "known_reviewed": 0
+    },
+    {
+      "review_rate": 0.1,
+      "coverage": 0.8997472620050547,
+      "accepted_known_accuracy": 0.9711815561959655,
+      "unfamiliar_accepted": 374,
+      "unfamiliar_total": 467,
+      "known_reviewed": 26
+    },
+    {
+      "review_rate": 0.2,
+      "coverage": 0.8003369839932604,
+      "accepted_known_accuracy": 0.9731743666169895,
+      "unfamiliar_accepted": 279,
+      "unfamiliar_total": 467,
+      "known_reviewed": 49
+    },
+    {
+      "review_rate": 0.3,
+      "coverage": 0.7000842459983151,
+      "accepted_known_accuracy": 0.9748822605965463,
+      "unfamiliar_accepted": 194,
+      "unfamiliar_total": 467,
+      "known_reviewed": 83
+    },
+    {
+      "review_rate": 0.5,
+      "coverage": 0.4995787700084246,
+      "accepted_known_accuracy": 0.978515625,
+      "unfamiliar_accepted": 81,
+      "unfamiliar_total": 467,
+      "known_reviewed": 208
+    }
+  ]
+}
+latency median s: 0.49589460350000536

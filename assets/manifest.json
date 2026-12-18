@@ -1,0 +1,37 @@
+{
+ "assets/smhi_logistic_head.npz.b85": {
+  "source": "models/smhi_logistic_head.npz",
+  "sha256": "5c9ffe193f857c87f3b41cab18e81286fe3c067354bd64123a8c84483a3b48ce",
+  "bytes": 24650
+ },
+ "assets/smhi_references.npz.b85": {
+  "source": "models/smhi_references.npz",
+  "sha256": "45c9a329f5b4d5dc81f6a1f9eeff8d73e88f3c082028814ba69cc5587d3d6002",
+  "bytes": 3551337
+ },
+ "assets/smhi-known-Mesodinium_rubrum.png.b85": {
+  "source": "examples/smhi-known-Mesodinium_rubrum.png",
+  "sha256": "d0e5fac557806964c1260cb8683b9522d75002a6f8bdaffe6450aa23c3c34c7d",
+  "bytes": 12559
+ },
+ "assets/smhi-known-Skeletonema_spp.png.b85": {
+  "source": "examples/smhi-known-Skeletonema_spp.png",
+  "sha256": "e39b028a67f7d11d6cdcf67e16d6573ad1ea11553293acd516eaee432dd74789",
+  "bytes": 5414
+ },
+ "assets/smhi-withheld-accepted-failure-Pseudosolenia_calcar-avis.png.b85": {
+  "source": "examples/smhi-withheld-accepted-failure-Pseudosolenia_calcar-avis.png",
+  "sha256": "dcac7f0f750cff977d56fda315861eb2ac97d3ec811b554d72a417175d724a4a",
+  "bytes": 21721
+ },
+ "assets/smhi-withheld-flagged-Pseudosolenia_calcar-avis.png.b85": {
+  "source": "examples/smhi-withheld-flagged-Pseudosolenia_calcar-avis.png",
+  "sha256": "554cce5f525a6fc5ae979f8f360dc4aca0209010b7978f05f42c6008e503fa3a",
+  "bytes": 22043
+ },
+ "assets/reference_thumbnails.zip.b85": {
+  "source": "SMHI training reference thumbnails (96px JPEG, CC BY 4.0)",
+  "sha256": "633fcdb24c28e44d57227d7ad77ae9f227e65bae7d3b2722fca99713c7ecf808",
+  "bytes": 2431931
+ }
+}

@@ -1,0 +1,353 @@
+{
+  "known_classes": [
+    "Aphanizomenon_flosaquae",
+    "Chaetoceros_sp",
+    "Cryptophyceae-Teleaulax",
+    "Eutreptiella_sp",
+    "Heterocapsa_triquetra",
+    "Pyramimonas_sp",
+    "Skeletonema_marinoi",
+    "Snowella-Woronichinia"
+  ],
+  "unfamiliar_val_classes": [
+    "Mesodinium_rubrum",
+    "Oocystis_sp"
+  ],
+  "unfamiliar_test_classes": [
+    "Dinophysis_acuminata",
+    "Thalassiosira_levanderi"
+  ],
+  "split_counts": {
+    "train": 2160,
+    "val_known": 720,
+    "test_known": 720,
+    "val_unfamiliar": 500,
+    "test_unfamiliar": 467
+  },
+  "validation": {
+    "auroc_by_scorer": {
+      "neg_max_softmax": 0.7064694444444445,
+      "nn_distance": 0.8997611111111111,
+      "mean_knn_distance": 0.8873861111111111
+    },
+    "chosen_scorer": "nn_distance",
+    "threshold": 0.07232064008712769,
+    "known_macro_f1": 0.9612813202968951
+  },
+  "test": {
+    "known_macro_f1": 0.9707752471593656,
+    "known_balanced_accuracy": 0.9708333333333333,
+    "known_accuracy": 0.9708333333333333,
+    "per_class_recall": {
+      "Aphanizomenon_flosaquae": 0.9666666666666667,
+      "Chaetoceros_sp": 0.9555555555555556,
+      "Cryptophyceae-Teleaulax": 0.9444444444444444,
+      "Eutreptiella_sp": 0.9333333333333333,
+      "Heterocapsa_triquetra": 0.9777777777777777,
+      "Pyramimonas_sp": 1.0,
+      "Skeletonema_marinoi": 0.9888888888888889,
+      "Snowella-Woronichinia": 1.0
+    },
+    "retrieval_recall_at_3": 0.9805555555555555,
+    "unknown_auroc": 0.8414079229122056,
+    "unknown_auprc": 0.713872300029898,
+    "false_accept_rate_unfamiliar": 0.23126338329764454,
+    "false_reject_rate_known": 0.23055555555555557,
+    "risk_coverage": [
+      {
+        "policy": "review_rate_0.0",
+        "reviewed": 0,
+        "review_rate": 0.0,
+        "coverage": 1.0,
+        "accepted": 1187,
+        "accepted_overall_accuracy": 0.5888795282224094,
+        "accepted_known_accuracy": 0.9708333333333333,
+        "unfamiliar_accepted": 467,
+        "unfamiliar_total": 467,
+        "unfamiliar_caught_in_review": 0,
+        "known_reviewed": 0,
+        "review_yield_unfamiliar_fraction": null,
+        "unfamiliar_catch_rate": 0.0
+      },
+      {
+        "policy": "review_rate_0.1",
+        "reviewed": 119,
+        "review_rate": 0.10025273799494525,
+        "coverage": 0.8997472620050547,
+        "accepted": 1068,
+        "accepted_overall_accuracy": 0.6310861423220974,
+        "accepted_known_accuracy": 0.9711815561959655,
+        "unfamiliar_accepted": 374,
+        "unfamiliar_total": 467,
+        "unfamiliar_caught_in_review": 93,
+        "known_reviewed": 26,
+        "review_yield_unfamiliar_fraction": 0.7815126050420168,
+        "unfamiliar_catch_rate": 0.19914346895074947
+      },
+      {
+        "policy": "review_rate_0.2",
+        "reviewed": 237,
+        "review_rate": 0.1996630160067397,
+        "coverage": 0.8003369839932604,
+        "accepted": 950,
+        "accepted_overall_accuracy": 0.6873684210526316,
+        "accepted_known_accuracy": 0.9731743666169895,
+        "unfamiliar_accepted": 279,
+        "unfamiliar_total": 467,
+        "unfamiliar_caught_in_review": 188,
+        "known_reviewed": 49,
+        "review_yield_unfamiliar_fraction": 0.7932489451476793,
+        "unfamiliar_catch_rate": 0.4025695931477516
+      },
+      {
+        "policy": "review_rate_0.3",
+        "reviewed": 356,
+        "review_rate": 0.2999157540016849,
+        "coverage": 0.7000842459983151,
+        "accepted": 831,
+        "accepted_overall_accuracy": 0.7472924187725631,
+        "accepted_known_accuracy": 0.9748822605965463,
+        "unfamiliar_accepted": 194,
+        "unfamiliar_total": 467,
+        "unfamiliar_caught_in_review": 273,
+        "known_reviewed": 83,
+        "review_yield_unfamiliar_fraction": 0.7668539325842697,
+        "unfamiliar_catch_rate": 0.5845824411134903
+      },
+      {
+        "policy": "review_rate_0.5",
+        "reviewed": 594,
+        "review_rate": 0.5004212299915753,
+        "coverage": 0.4995787700084246,
+        "accepted": 593,
+        "accepted_overall_accuracy": 0.8448566610455311,
+        "accepted_known_accuracy": 0.978515625,
+        "unfamiliar_accepted": 81,
+        "unfamiliar_total": 467,
+        "unfamiliar_caught_in_review": 386,
+        "known_reviewed": 208,
+        "review_yield_unfamiliar_fraction": 0.6498316498316499,
+        "unfamiliar_catch_rate": 0.8265524625267666
+      },
+      {
+        "policy": "frozen_threshold",
+        "reviewed": 525,
+        "review_rate": 0.44229149115417016,
+        "coverage": 0.5577085088458298,
+        "accepted": 662,
+        "accepted_overall_accuracy": 0.8202416918429003,
+        "accepted_known_accuracy": 0.98014440433213,
+        "unfamiliar_accepted": 108,
+        "unfamiliar_total": 467,
+        "unfamiliar_caught_in_review": 359,
+        "known_reviewed": 166,
+        "review_yield_unfamiliar_fraction": 0.6838095238095238,
+        "unfamiliar_catch_rate": 0.7687366167023555
+      }
+    ],
+    "unknown_auprc_definition": "tie-grouped average precision"
+  },
+  "failures": {
+    "confident_wrong_known": [
+      {
+        "path": "labeled_20201020/Eutreptiella_sp/Eutreptiella_sp_1747.png",
+        "true": "Eutreptiella_sp",
+        "predicted": "Cryptophyceae-Teleaulax",
+        "score": 0.9944295883178711
+      },
+      {
+        "path": "labeled_20201020/Cryptophyceae-Teleaulax/Teleaulax_sp_1067.png",
+        "true": "Cryptophyceae-Teleaulax",
+        "predicted": "Pyramimonas_sp",
+        "score": 0.9907021522521973
+      },
+      {
+        "path": "labeled_20201020/Cryptophyceae-Teleaulax/Cryptophyceae_drop_1203.png",
+        "true": "Cryptophyceae-Teleaulax",
+        "predicted": "Eutreptiella_sp",
+        "score": 0.989825963973999
+      },
+      {
+        "path": "labeled_20201020/Skeletonema_marinoi/Skeletonema_marinoi_2675.png",
+        "true": "Skeletonema_marinoi",
+        "predicted": "Chaetoceros_sp",
+        "score": 0.8734517693519592
+      },
+      {
+        "path": "labeled_20201020/Eutreptiella_sp/Eutreptiella_sp_497.png",
+        "true": "Eutreptiella_sp",
+        "predicted": "Cryptophyceae-Teleaulax",
+        "score": 0.8585177063941956
+      },
+      {
+        "path": "labeled_20201020/Cryptophyceae-Teleaulax/Cryptophyceae_drop_2904.png",
+        "true": "Cryptophyceae-Teleaulax",
+        "predicted": "Pyramimonas_sp",
+        "score": 0.8125513792037964
+      },
+      {
+        "path": "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_2449.png",
+        "true": "Aphanizomenon_flosaquae",
+        "predicted": "Cryptophyceae-Teleaulax",
+        "score": 0.8098931908607483
+      },
+      {
+        "path": "labeled_20201020/Chaetoceros_sp/Chaetoceros_sp_1266.png",
+        "true": "Chaetoceros_sp",
+        "predicted": "Eutreptiella_sp",
+        "score": 0.8010292053222656
+      },
+      {
+        "path": "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_6173.png",
+        "true": "Aphanizomenon_flosaquae",
+        "predicted": "Cryptophyceae-Teleaulax",
+        "score": 0.7633205652236938
+      },
+      {
+        "path": "labeled_20201020/Aphanizomenon_flosaquae/Aphanizomenon_flosaquae_5779.png",
+        "true": "Aphanizomenon_flosaquae",
+        "predicted": "Chaetoceros_sp",
+        "score": 0.7182069420814514
+      }
+    ],
+    "accepted_unfamiliar_count": 108,
+    "accepted_unfamiliar_examples": [
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_558.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Chaetoceros_sp",
+        "unfamiliarity": 0.052187979221343994
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_1866.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.0526738166809082
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_1804.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.06585496664047241
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_2148.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.043277204036712646
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_1464.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Heterocapsa_triquetra",
+        "unfamiliarity": 0.06307530403137207
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_704.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.04255330562591553
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_1719.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.04125303030014038
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_1211.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.06099677085876465
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_109.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.04622083902359009
+      },
+      {
+        "path": "labeled_20201020/Thalassiosira_levanderi/Thalassiosira_levanderi_493.png",
+        "true": "Thalassiosira_levanderi",
+        "predicted": "Pyramimonas_sp",
+        "unfamiliarity": 0.03630942106246948
+      }
+    ]
+  },
+  "latency_median_s_single_image": 0.49589460350000536,
+  "model": {
+    "backbone": "ResNet18 ImageNet frozen",
+    "head": "multinomial logistic regression",
+    "image_size": 128,
+    "embedding_dim": 512
+  },
+  "artifact": {
+    "run_id": "dabef8ee0a2b4ec9",
+    "manifest_fingerprint": "b26c60c60e9e8da3a4c4c05a8b738b0a4b5cb1dae7d7a1c84d3b8ca08b9e36a6",
+    "model": {
+      "backbone": "ResNet18 ImageNet frozen (torchvision ResNet18_Weights.DEFAULT)",
+      "image_size": 128,
+      "preprocessing": "aspect-preserving white pad, bilinear resize, ImageNet mean/std",
+      "embedding_dim": 512,
+      "head": "multinomial logistic regression, L2=1.0, torch LBFGS"
+    },
+    "benchmark": "syke_v1",
+    "chosen_scorer": "nn_distance",
+    "threshold": 0.07232064008712769,
+    "known_classes": [
+      "Aphanizomenon_flosaquae",
+      "Chaetoceros_sp",
+      "Cryptophyceae-Teleaulax",
+      "Eutreptiella_sp",
+      "Heterocapsa_triquetra",
+      "Pyramimonas_sp",
+      "Skeletonema_marinoi",
+      "Snowella-Woronichinia"
+    ],
+    "cache_state_before_stamp": "legacy-unfingerprinted (stamped after reproduction check)"
+  },
+  "per_unfamiliar_class": {
+    "validation": {
+      "Mesodinium_rubrum": {
+        "n_images": 250,
+        "n_samples": null,
+        "auroc_vs_known_pool": 0.8928,
+        "false_accept_count": 21,
+        "false_accept_rate": 0.084,
+        "top_wrong_known_class": "Heterocapsa_triquetra",
+        "top_wrong_known_count": 190
+      },
+      "Oocystis_sp": {
+        "n_images": 250,
+        "n_samples": null,
+        "auroc_vs_known_pool": 0.9067222222222222,
+        "false_accept_count": 13,
+        "false_accept_rate": 0.052,
+        "top_wrong_known_class": "Chaetoceros_sp",
+        "top_wrong_known_count": 137
+      },
+      "_macro_false_accept_rate": 0.068
+    },
+    "test": {
+      "Dinophysis_acuminata": {
+        "n_images": 217,
+        "n_samples": null,
+        "auroc_vs_known_pool": 0.9532642089093702,
+        "false_accept_count": 0,
+        "false_accept_rate": 0.0,
+        "top_wrong_known_class": "Heterocapsa_triquetra",
+        "top_wrong_known_count": 168
+      },
+      "Thalassiosira_levanderi": {
+        "n_images": 250,
+        "n_samples": null,
+        "auroc_vs_known_pool": 0.7443166666666666,
+        "false_accept_count": 108,
+        "false_accept_rate": 0.432,
+        "top_wrong_known_class": "Pyramimonas_sp",
+        "top_wrong_known_count": 111
+      },
+      "_macro_false_accept_rate": 0.216
+    }
+  }
+}
